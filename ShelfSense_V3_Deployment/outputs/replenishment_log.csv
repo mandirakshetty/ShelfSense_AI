@@ -1,0 +1,3 @@
+action_timestamp,audit_id,category,zone_id,product,visible_count,capacity,proposed_refill,replenishment_quantity,approval_status,manager_note
+2026-12-06T18:11:07.354847+00:00,9ae5276f-d134-46ed-aa80-1c5c342f650b,Juice,Z2,Mirinda,1,40,37,37,Approved,
+2026-12-06T18:11:19.961862+00:00,9ae5276f-d134-46ed-aa80-1c5c342f650b,Juice,Z2,Mirinda,1,40,37,37,Restocked,

@@ -1,0 +1,130 @@
+{
+  "defaults": {
+    "capacity": 12,
+    "minimum": 4,
+    "unit_price": 40,
+    "backroom_stock": 24
+  },
+  "products": {
+    "Coca-Cola": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 4,
+      "unit_price": 40.0,
+      "backroom_stock": 30
+    },
+    "Thums Up": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 4,
+      "unit_price": 40.0,
+      "backroom_stock": 30
+    },
+    "Pepsi": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 4,
+      "unit_price": 40.0,
+      "backroom_stock": 24
+    },
+    "Sprite": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 4,
+      "unit_price": 40.0,
+      "backroom_stock": 24
+    },
+    "Fanta": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 4,
+      "unit_price": 40.0,
+      "backroom_stock": 24
+    },
+    "Maaza": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 20
+    },
+    "Frooti": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 50,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 20
+    },
+    "Limca": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 30,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 18
+    },
+    "Mirinda": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 40,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 0
+    },
+    "Mountain Dew": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 30,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 18
+    },
+    "7UP": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 40,
+      "minimum": 3,
+      "unit_price": 40.0,
+      "backroom_stock": 18
+    },
+    "Coke Zero": {
+      "configured": true,
+      "depth_per_facing": 1,
+      "capacity": 20,
+      "minimum": 2,
+      "unit_price": 45.0,
+      "backroom_stock": 12
+    },
+    "Sprite Zero": {
+      "configured": true,
+      "depth_per_facing": 3,
+      "capacity": 10,
+      "minimum": 2,
+      "unit_price": 45.0,
+      "backroom_stock": 12
+    }
+  },
+  "zones": {
+    "Juice::Z1": [
+      "Coca-Cola",
+      "Fanta",
+      "Sprite",
+      "Pepsi"
+    ],
+    "Juice::Z2": [
+      "Thums Up",
+      "Coca-Cola",
+      "Fanta",
+      "Pepsi",
+      "Mirinda"
+    ]
+  },
+  "zone_targets": {}
+}

@@ -1,0 +1,1314 @@
+{
+  "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+  "timestamp": "2026-12-06T18:10:21.702647+00:00",
+  "category": "Juice",
+  "zone_id": "Z2",
+  "zone_name": "Zone 2",
+  "source_type": "image",
+  "summary": {
+    "category": "Juice",
+    "zone_id": "Z2",
+    "zone_name": "Zone 2",
+    "scan_mode": "replace",
+    "added_from_previous": false,
+    "images_scanned": 1,
+    "total_detected": 59,
+    "batch_detected": 59,
+    "monitored_products": 59,
+    "unknown_products": 11,
+    "uncertain_products": 1,
+    "detected_rows": 4,
+    "source_type": "image",
+    "total_estimated_stock": 177,
+    "total_backroom_stock": 108,
+    "total_store_inventory": 285,
+    "unconfigured_products": 0,
+    "review_required_products": 5,
+    "shelf_availability": 59.17,
+    "empty_regions": 2,
+    "estimated_missing_units": 5,
+    "low_stock_products": 1,
+    "stockout_products": 0,
+    "excess_products": 2,
+    "excess_units": 35,
+    "replenishment_units": 37,
+    "proposed_refill_units": 37,
+    "pending_approvals": 0,
+    "approved_items": 0,
+    "restocked_items": 1,
+    "dismissed_items": 0,
+    "revenue_at_risk": 0,
+    "revenue_protected": 962.0
+  },
+  "detections": [
+    {
+      "product": "Thums Up",
+      "bbox": [
+        27,
+        156,
+        75,
+        306
+      ],
+      "confidence": 0.9354,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        384,
+        160,
+        430,
+        309
+      ],
+      "confidence": 0.9237,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        250,
+        158,
+        297,
+        307
+      ],
+      "confidence": 0.9227,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        48,
+        370,
+        91,
+        508
+      ],
+      "confidence": 0.9199,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        162,
+        157,
+        210,
+        307
+      ],
+      "confidence": 0.9199,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        219,
+        367,
+        263,
+        507
+      ],
+      "confidence": 0.9164,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        8,
+        367,
+        51,
+        505
+      ],
+      "confidence": 0.9154,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        294,
+        160,
+        341,
+        308
+      ],
+      "confidence": 0.9109,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        118,
+        157,
+        165,
+        305
+      ],
+      "confidence": 0.9103,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        91,
+        375,
+        135,
+        508
+      ],
+      "confidence": 0.9089,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        478,
+        162,
+        522,
+        311
+      ],
+      "confidence": 0.9053,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        132,
+        370,
+        177,
+        508
+      ],
+      "confidence": 0.9044,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        367,
+        0,
+        402,
+        113
+      ],
+      "confidence": 0.9034,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        397,
+        0,
+        433,
+        112
+      ],
+      "confidence": 0.9006,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        332,
+        0,
+        372,
+        112
+      ],
+      "confidence": 0.9,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        175,
+        366,
+        222,
+        507
+      ],
+      "confidence": 0.8979,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        429,
+        0,
+        466,
+        113
+      ],
+      "confidence": 0.8958,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        340,
+        160,
+        385,
+        307
+      ],
+      "confidence": 0.893,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        431,
+        162,
+        480,
+        309
+      ],
+      "confidence": 0.8896,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        207,
+        158,
+        253,
+        306
+      ],
+      "confidence": 0.8894,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        170,
+        0,
+        203,
+        110
+      ],
+      "confidence": 0.8856,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        7,
+        0,
+        46,
+        110
+      ],
+      "confidence": 0.8822,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        748,
+        1,
+        785,
+        117
+      ],
+      "confidence": 0.878,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        560,
+        1,
+        594,
+        115
+      ],
+      "confidence": 0.8763,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        699,
+        359,
+        746,
+        505
+      ],
+      "confidence": 0.8755,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        527,
+        0,
+        562,
+        115
+      ],
+      "confidence": 0.8728,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        202,
+        0,
+        235,
+        110
+      ],
+      "confidence": 0.8712,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        138,
+        0,
+        172,
+        110
+      ],
+      "confidence": 0.8706,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        622,
+        2,
+        656,
+        116
+      ],
+      "confidence": 0.8701,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        233,
+        0,
+        268,
+        109
+      ],
+      "confidence": 0.868,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        42,
+        0,
+        79,
+        110
+      ],
+      "confidence": 0.8635,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        265,
+        12,
+        300,
+        111
+      ],
+      "confidence": 0.8615,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        750,
+        363,
+        799,
+        514
+      ],
+      "confidence": 0.8596,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        519,
+        161,
+        565,
+        311
+      ],
+      "confidence": 0.8593,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        591,
+        2,
+        625,
+        117
+      ],
+      "confidence": 0.8592,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        652,
+        23,
+        689,
+        117
+      ],
+      "confidence": 0.8531,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        714,
+        1,
+        752,
+        117
+      ],
+      "confidence": 0.8525,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        75,
+        29,
+        111,
+        110
+      ],
+      "confidence": 0.8523,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        0,
+        156,
+        29,
+        307
+      ],
+      "confidence": 0.8513,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        72,
+        153,
+        119,
+        306
+      ],
+      "confidence": 0.8486,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        462,
+        1,
+        498,
+        113
+      ],
+      "confidence": 0.8479,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        261,
+        368,
+        306,
+        508
+      ],
+      "confidence": 0.8416,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        746,
+        155,
+        799,
+        310
+      ],
+      "confidence": 0.8334,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        494,
+        2,
+        529,
+        114
+      ],
+      "confidence": 0.8278,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        656,
+        358,
+        700,
+        504
+      ],
+      "confidence": 0.8121,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        611,
+        366,
+        657,
+        505
+      ],
+      "confidence": 0.7837,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        685,
+        4,
+        719,
+        117
+      ],
+      "confidence": 0.7704,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        109,
+        0,
+        141,
+        110
+      ],
+      "confidence": 0.75,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Pepsi",
+      "bbox": [
+        480,
+        372,
+        511,
+        505
+      ],
+      "confidence": 0.7162,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Pepsi",
+      "bbox": [
+        393,
+        358,
+        439,
+        503
+      ],
+      "confidence": 0.584,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        561,
+        155,
+        610,
+        309
+      ],
+      "confidence": 0.5813,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        605,
+        157,
+        637,
+        298
+      ],
+      "confidence": 0.5788,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Coca-Cola",
+      "bbox": [
+        297,
+        17,
+        334,
+        111
+      ],
+      "confidence": 0.5626,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        630,
+        157,
+        678,
+        300
+      ],
+      "confidence": 0.5127,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Thums Up",
+      "bbox": [
+        785,
+        5,
+        799,
+        116
+      ],
+      "confidence": 0.498,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Pepsi",
+      "bbox": [
+        566,
+        362,
+        613,
+        507
+      ],
+      "confidence": 0.4803,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Mirinda",
+      "bbox": [
+        564,
+        157,
+        608,
+        309
+      ],
+      "confidence": 0.4436,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Pepsi",
+      "bbox": [
+        350,
+        360,
+        395,
+        504
+      ],
+      "confidence": 0.4435,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    },
+    {
+      "product": "Fanta",
+      "bbox": [
+        693,
+        150,
+        749,
+        308
+      ],
+      "confidence": 0.3945,
+      "status": "recognised",
+      "source": "brand",
+      "image_index": 1
+    }
+  ],
+  "uncertain_detections": [
+    {
+      "product": "Fanta",
+      "bbox": [
+        558,
+        347,
+        587,
+        391
+      ],
+      "confidence": 0.1813,
+      "status": "uncertain",
+      "source": "brand",
+      "image_index": 1
+    }
+  ],
+  "unknown_detections": [
+    {
+      "product": "Unknown product",
+      "bbox": [
+        307,
+        351,
+        348,
+        506
+      ],
+      "confidence": 0.8277,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        525,
+        350,
+        567,
+        510
+      ],
+      "confidence": 0.8091,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        438,
+        357,
+        479,
+        506
+      ],
+      "confidence": 0.7932,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        369,
+        535,
+        450,
+        599
+      ],
+      "confidence": 0.6377,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        596,
+        534,
+        661,
+        599
+      ],
+      "confidence": 0.6194,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        198,
+        533,
+        284,
+        598
+      ],
+      "confidence": 0.6187,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        559,
+        552,
+        589,
+        599
+      ],
+      "confidence": 0.5727,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        665,
+        533,
+        703,
+        599
+      ],
+      "confidence": 0.5677,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        286,
+        533,
+        365,
+        599
+      ],
+      "confidence": 0.5424,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        101,
+        534,
+        187,
+        599
+      ],
+      "confidence": 0.4877,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    },
+    {
+      "product": "Unknown product",
+      "bbox": [
+        722,
+        543,
+        754,
+        599
+      ],
+      "confidence": 0.4737,
+      "status": "unknown",
+      "source": "generic",
+      "image_index": 1
+    }
+  ],
+  "empty_regions": [
+    {
+      "shelf_id": "Z2-R4",
+      "zone_id": "Z2",
+      "bbox": [
+        451,
+        533,
+        560,
+        599
+      ],
+      "status": "Detected Empty Space",
+      "verified": false,
+      "width_percent": 13.6,
+      "estimated_missing_units": 3
+    },
+    {
+      "shelf_id": "Z2-R4",
+      "zone_id": "Z2",
+      "bbox": [
+        0,
+        533,
+        102,
+        599
+      ],
+      "status": "Detected Empty Space",
+      "verified": false,
+      "width_percent": 12.8,
+      "estimated_missing_units": 2
+    }
+  ],
+  "row_metrics": [
+    {
+      "shelf_id": "Z2-R1",
+      "recognised_count": 25,
+      "detected_area_occupancy": 96.0,
+      "empty_gaps": 0
+    },
+    {
+      "shelf_id": "Z2-R2",
+      "recognised_count": 19,
+      "detected_area_occupancy": 95.3,
+      "empty_gaps": 0
+    },
+    {
+      "shelf_id": "Z2-R3",
+      "recognised_count": 15,
+      "detected_area_occupancy": 87.4,
+      "empty_gaps": 0
+    },
+    {
+      "shelf_id": "Z2-R4",
+      "recognised_count": 0,
+      "detected_area_occupancy": 62.3,
+      "empty_gaps": 2
+    }
+  ],
+  "shelf_metrics": [
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "images_scanned": 1,
+      "recognised_count": 59,
+      "unknown_or_uncertain_count": 12,
+      "detected_rows": 4,
+      "detected_area_occupancy": 85.3,
+      "potential_empty_regions": 2
+    }
+  ],
+  "inventory": [
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Coca-Cola",
+      "configured": true,
+      "visible_count": 17,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 51,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": 1,
+      "minimum_stock": 4,
+      "excess_units": 1,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 30,
+      "total_store_inventory": 81,
+      "availability_percent": 100.0,
+      "status": "Excess Stock",
+      "priority": "Overstock",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    },
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Fanta",
+      "configured": true,
+      "visible_count": 9,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 27,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": -23,
+      "minimum_stock": 4,
+      "excess_units": 0,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 24,
+      "total_store_inventory": 51,
+      "availability_percent": 54.0,
+      "status": "Healthy",
+      "priority": "Normal",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    },
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Mirinda",
+      "configured": true,
+      "visible_count": 1,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 3,
+      "initial_stock": 40,
+      "capacity": 40,
+      "delta_from_initial": -37,
+      "minimum_stock": 3,
+      "excess_units": 0,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 0,
+      "total_store_inventory": 3,
+      "availability_percent": 7.5,
+      "status": "Low Stock",
+      "priority": "Medium",
+      "review_required": true,
+      "proposed_refill": 37,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 37,
+      "revenue_at_risk": 962.0,
+      "approval_status": "Restocked",
+      "manager_note": "",
+      "action_timestamp": "2026-12-06T18:11:19.961862+00:00"
+    },
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Pepsi",
+      "configured": true,
+      "visible_count": 4,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 12,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": -38,
+      "minimum_stock": 4,
+      "excess_units": 0,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 24,
+      "total_store_inventory": 36,
+      "availability_percent": 24.0,
+      "status": "Healthy",
+      "priority": "Normal",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    },
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Thums Up",
+      "configured": true,
+      "visible_count": 28,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 84,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": 34,
+      "minimum_stock": 4,
+      "excess_units": 34,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 30,
+      "total_store_inventory": 114,
+      "availability_percent": 100.0,
+      "status": "Excess Stock",
+      "priority": "Overstock",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    }
+  ],
+  "replenishment": [
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Mirinda",
+      "configured": true,
+      "visible_count": 1,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 3,
+      "initial_stock": 40,
+      "capacity": 40,
+      "delta_from_initial": -37,
+      "minimum_stock": 3,
+      "excess_units": 0,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 0,
+      "total_store_inventory": 3,
+      "availability_percent": 7.5,
+      "status": "Low Stock",
+      "priority": "Medium",
+      "review_required": true,
+      "proposed_refill": 37,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 37,
+      "revenue_at_risk": 962.0,
+      "approval_status": "Restocked",
+      "manager_note": "",
+      "action_timestamp": "2026-12-06T18:11:19.961862+00:00"
+    }
+  ],
+  "excess_items": [
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Thums Up",
+      "configured": true,
+      "visible_count": 28,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 84,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": 34,
+      "minimum_stock": 4,
+      "excess_units": 34,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 30,
+      "total_store_inventory": 114,
+      "availability_percent": 100.0,
+      "status": "Excess Stock",
+      "priority": "Overstock",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    },
+    {
+      "audit_id": "9ae5276f-d134-46ed-aa80-1c5c342f650b",
+      "timestamp": "2026-12-06T18:10:21.702647+00:00",
+      "category": "Juice",
+      "shelf_id": "Z2",
+      "zone_id": "Z2",
+      "zone_name": "Zone 2",
+      "product": "Coca-Cola",
+      "configured": true,
+      "visible_count": 17,
+      "depth_per_facing": 3,
+      "estimated_shelf_stock": 51,
+      "initial_stock": 50,
+      "capacity": 50,
+      "delta_from_initial": 1,
+      "minimum_stock": 4,
+      "excess_units": 1,
+      "unit_price": 40.0,
+      "lost_sales_factor": 0.65,
+      "backroom_stock": 30,
+      "total_store_inventory": 81,
+      "availability_percent": 100.0,
+      "status": "Excess Stock",
+      "priority": "Overstock",
+      "review_required": true,
+      "proposed_refill": 0,
+      "suggested_dispatch": 0,
+      "replenishment_quantity": 0,
+      "revenue_at_risk": 0.0,
+      "approval_status": "No Action Required",
+      "manager_note": "",
+      "action_timestamp": null
+    }
+  ]
+}

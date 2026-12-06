@@ -1,0 +1,12 @@
+{
+  "store_name": "ShelfSense Store #01",
+  "default_category": "Juice",
+  "currency": "INR",
+  "currency_symbol": "₹",
+  "default_unit_price": 40,
+  "gross_margin_percent": 22,
+  "manual_audit_minutes_per_zone": 6.0,
+  "ai_audit_seconds": 10,
+  "staff_hourly_cost": 180,
+  "stockout_lost_sales_factor": 0.65
+}

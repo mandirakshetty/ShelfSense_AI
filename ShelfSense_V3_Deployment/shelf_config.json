@@ -1,0 +1,18 @@
+{
+  "categories": [
+    {
+      "id": "Juice",
+      "name": "Chilled Beverages & Juices",
+      "zones": [
+        {
+          "id": "Z1",
+          "name": "Zone 1"
+        },
+        {
+          "id": "Z2",
+          "name": "Zone 2"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+# Python / Backend
+ShelfSense_V3_Deployment/myenv/
+ShelfSense_V3_Deployment/venv/
+ShelfSense_V3_Deployment/.venv/
+**/__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Frontend / Node
+shelfsense-frontend/node_modules/
+shelfsense-frontend/dist/
+shelfsense-frontend/.env
+shelfsense-frontend/.env.local
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db

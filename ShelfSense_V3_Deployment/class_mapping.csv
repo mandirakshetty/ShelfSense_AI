@@ -1,0 +1,507 @@
+source,role,old_id,original,mapped
+bottle_shelves,brand,0,coca,Coca-Cola
+bottle_shelves,brand,1,fanta,Fanta
+bottle_shelves,brand,2,sprite,Sprite
+shelf_detection,brand,0,Coke 325ml,Coca-Cola
+shelf_detection,brand,1,Coke 510ml,Coca-Cola
+shelf_detection,brand,2,Coke Zero 510 ml,Coke Zero
+shelf_detection,brand,3,Coke Zero x Pack 325ml,
+shelf_detection,brand,4,Coke Zero325ml,Coke Zero
+shelf_detection,brand,5,Coke x Pack 325ml,
+shelf_detection,brand,6,Est CocoMansi x Pack 325ml,
+shelf_detection,brand,7,Est Cola x Pack 325ml,
+shelf_detection,brand,8,Est Grape Berry x Pack 325ml,
+shelf_detection,brand,9,Fanta Dang Manao Soda 500ml,Fanta
+shelf_detection,brand,10,Fanta Grape 325ml,Fanta
+shelf_detection,brand,11,Fanta Grape 500ml,Fanta
+shelf_detection,brand,12,Fanta Grape x Pack 325ml,
+shelf_detection,brand,13,Fanta Mixed Fruit 325ml,Fanta
+shelf_detection,brand,14,Fanta Mixed Fruit x Pack325ml,
+shelf_detection,brand,15,Fanta Orange 325ml,Fanta
+shelf_detection,brand,16,Fanta Orange 500ml,Fanta
+shelf_detection,brand,17,Fanta Orange x Pack 325ml,
+shelf_detection,brand,18,Fanta Strawberry 325ml,Fanta
+shelf_detection,brand,19,Mini Coke Zero x Pack 180ml,
+shelf_detection,brand,20,Mini Coke x Pack 180ml,
+shelf_detection,brand,21,Pepsi 325ml,Pepsi
+shelf_detection,brand,22,Pepsi 410ml,Pepsi
+shelf_detection,brand,23,Pepsi 550ml,Pepsi
+shelf_detection,brand,24,Pepsi UME 325ml,
+shelf_detection,brand,25,Pepsi UME x Pack 325ml,
+shelf_detection,brand,26,Pepsi Zero 325ml,
+shelf_detection,brand,27,Pepsi x Pack 245ml,
+shelf_detection,brand,28,Pepsi x Pack 325ml,
+shelf_detection,brand,29,Pepsi x Pack 330ml,
+shelf_detection,brand,30,Sprite 325ml,Sprite
+shelf_detection,brand,31,Sprite 500ml,Sprite
+shelf_detection,brand,32,Sprite Zero 500 ml,Sprite Zero
+retail_products,brand,0,Chocolatechip cookie,
+retail_products,brand,1,Coca Cola Can 250ml,Coca-Cola
+retail_products,brand,2,Fanta 500ml,Fanta
+retail_products,brand,3,Lays Masala,
+retail_products,brand,4,Lifebuoy Soap,
+retail_products,brand,5,Meezan Ultra Rich Tea 190g,
+retail_products,brand,6,Oreo Biscuit Half Roll,
+retail_products,brand,7,Pocari Sweat,
+retail_products,brand,8,Roma Kelapa,
+retail_products,brand,9,Sunsilk Shampoo 160ml,
+retail_products,brand,10,Super Crisp BBQ 30gm,
+retail_products,brand,11,Supreme Tea 95g,
+retail_products,brand,12,Teh Sosro-Kotak,
+retail_products,brand,13,Vaseline Lotion 100ml,
+retail_products,brand,14,aqua,
+retail_products,brand,15,chitato,
+retail_products,brand,16,indomie,
+retail_products,brand,17,pepsodent,
+retail_products,brand,18,shampoo,
+retail_products,brand,19,tissue,
+indian_beverages,brand,0,7up-bottle,7UP
+indian_beverages,brand,1,7up-can,7UP
+indian_beverages,brand,2,cocacola-bottle,Coca-Cola
+indian_beverages,brand,3,cocacola-can,Coca-Cola
+indian_beverages,brand,4,dew-bottle,Mountain Dew
+indian_beverages,brand,5,dew-can,Mountain Dew
+indian_beverages,brand,6,fanta-bottle,Fanta
+indian_beverages,brand,7,fanta-can,Fanta
+indian_beverages,brand,8,frooti-bottle,Frooti
+indian_beverages,brand,9,limca-bottle,Limca
+indian_beverages,brand,10,limca-can,Limca
+indian_beverages,brand,11,maaza-bottle,Maaza
+indian_beverages,brand,12,mirinda-bottle,Mirinda
+indian_beverages,brand,13,mirinda-can,Mirinda
+indian_beverages,brand,14,pepsi-bottle,Pepsi
+indian_beverages,brand,15,pepsi-can,Pepsi
+indian_beverages,brand,16,sprite-bottle,Sprite
+indian_beverages,brand,17,sprite-can,Sprite
+indian_beverages,brand,18,thumbsup-can,Thums Up
+indian_beverages,brand,19,thumsup-bottle,Thums Up
+indian_softdrinks,brand_extra,0,ADRENALINE_RUSH_ENERGY_DRINK,
+indian_softdrinks,brand_extra,1,ALO_FRUT,
+indian_softdrinks,brand_extra,2,APPY_FIZZ,
+indian_softdrinks,brand_extra,3,APPY_FIZZ_RED,
+indian_softdrinks,brand_extra,4,AQUAFINA_WATER_1L,
+indian_softdrinks,brand_extra,5,AQUAVESS_500ML,
+indian_softdrinks,brand_extra,6,BISLERI_WATER_1L,
+indian_softdrinks,brand_extra,7,BISLERI_WATER_2L,
+indian_softdrinks,brand_extra,8,CAMPA_COLA,
+indian_softdrinks,brand_extra,9,CAMPA_ENERGY_DRINK_100ML,
+indian_softdrinks,brand_extra,10,CAMPA_ENERGY_DRINK_CAN,
+indian_softdrinks,brand_extra,11,CAMPA_LEMON_600ML,
+indian_softdrinks,brand_extra,12,CAMPA_ORANGE,
+indian_softdrinks,brand_extra,13,COCA_COLA_1.25ML,Coca-Cola
+indian_softdrinks,brand_extra,14,COCA_COLA_200ML,Coca-Cola
+indian_softdrinks,brand_extra,15,COCA_COLA_2L,Coca-Cola
+indian_softdrinks,brand_extra,16,COCA_COLA_2ML,Coca-Cola
+indian_softdrinks,brand_extra,17,COCA_COLA_750ML,Coca-Cola
+indian_softdrinks,brand_extra,18,CREAMBELL BADAM 180ML,
+indian_softdrinks,brand_extra,19,CREAMBELL CHOCO 180ML,
+indian_softdrinks,brand_extra,20,DITE_COKE,
+indian_softdrinks,brand_extra,21,DITE_COKE_CAN_180ML,
+indian_softdrinks,brand_extra,22,FANTA_750ML,Fanta
+indian_softdrinks,brand_extra,23,FROOTI,Frooti
+indian_softdrinks,brand_extra,24,KINGFISHER_WATER_1L,
+indian_softdrinks,brand_extra,25,LAHORI_ZEERA_160ML,
+indian_softdrinks,brand_extra,26,LIMCA_250ML,Limca
+indian_softdrinks,brand_extra,27,LIMCA_2L,Limca
+indian_softdrinks,brand_extra,28,LIMCA_750ML,Limca
+indian_softdrinks,brand_extra,29,LIMONATA_LEMON_MINT_200ML,
+indian_softdrinks,brand_extra,30,MAZA_400,Maaza
+indian_softdrinks,brand_extra,31,MAZA_750ML,Maaza
+indian_softdrinks,brand_extra,32,MINUTE_MAID_PULPY_150ML,
+indian_softdrinks,brand_extra,33,MINUTE_MAID_PULPY_250ML,
+indian_softdrinks,brand_extra,34,MIRINDA_ORANGE_1.25L,Mirinda
+indian_softdrinks,brand_extra,35,MIRINDA_ORANGE_160ML,Mirinda
+indian_softdrinks,brand_extra,36,MIRINDA_ORANGE_2.25L,Mirinda
+indian_softdrinks,brand_extra,37,MIRINDA_ORANGE_400ML,Mirinda
+indian_softdrinks,brand_extra,38,MOUNTAIN_DEW,Mountain Dew
+indian_softdrinks,brand_extra,39,NIMBOOZ_,
+indian_softdrinks,brand_extra,40,PAPERBOAT_SWING_200 ML,
+indian_softdrinks,brand_extra,41,PAPERBOAT_SWING_600 ML,
+indian_softdrinks,brand_extra,42,PAPERBOAT_WINGS_150 ML,
+indian_softdrinks,brand_extra,43,PEPSI_1.25L,Pepsi
+indian_softdrinks,brand_extra,44,PEPSI_400,Pepsi
+indian_softdrinks,brand_extra,45,PEPSI_400ML,Pepsi
+indian_softdrinks,brand_extra,46,PEPSI_750ML,Pepsi
+indian_softdrinks,brand_extra,47,PEPSI_CAN_300ML,Pepsi
+indian_softdrinks,brand_extra,48,PREDATOR_ENERY_DRINK_250ML,
+indian_softdrinks,brand_extra,49,REDBULL_CAN,
+indian_softdrinks,brand_extra,50,SMOODH_LASSI_130ML,
+indian_softdrinks,brand_extra,51,SPRITE_,Sprite
+indian_softdrinks,brand_extra,52,STING_RED_300ML,
+indian_softdrinks,brand_extra,53,THUMBSUP_1L,Thums Up
+indian_softdrinks,brand_extra,54,THUMBSUP_250ML,Thums Up
+indian_softdrinks,brand_extra,55,THUMBSUP_750ML,Thums Up
+indian_softdrinks,brand_extra,56,TROPICANA_MIXED_FRUIT,
+indian_softdrinks,brand_extra,57,WATER_750ML,
+visi_cooler,brand_extra,0,energyDrink-hurricane-hurricaneCanEnergyDrink-250ml,
+visi_cooler,brand_extra,1,energyDrink-monster-monsterEnergy-350ml,
+visi_cooler,brand_extra,2,energyDrink-redbull-redBullCan-355ml,
+visi_cooler,brand_extra,3,energyDrink-redbull-redBullCurubaElderFlavour-250ml,
+visi_cooler,brand_extra,4,energyDrink-redbull-redBullDrinkSugarfree-250ml,
+visi_cooler,brand_extra,5,energyDrink-redbull-redBullTropicalFlavour-250ml,
+visi_cooler,brand_extra,6,energyDrink-redbull-redBullWatermelonFlavour-250ml,
+visi_cooler,brand_extra,7,energyDrink-redbull-redbullEnergyDrink-250ml,
+visi_cooler,brand_extra,8,energyDrink-reliance-campaEnergyCitrusKickCan-185ml,
+visi_cooler,brand_extra,9,energyDrink-reliance-campaEnergyColaBottle-250ml,
+visi_cooler,brand_extra,10,energyDrink-reliance-campaEnergyGoldBoostCan-330ml,
+visi_cooler,brand_extra,11,energyDrink-reliance-campaEnergyGoldBoostCbcCan-185ml,
+visi_cooler,brand_extra,12,energyDrink-reliance-campaEnergyLemonKickBottle-150ml,
+visi_cooler,brand_extra,13,energyDrink-reliance-campaEnergyLemonKickBottle-250ml,
+visi_cooler,brand_extra,14,softDrink-cocaCola-cocaColaCan-300ml,Coca-Cola
+visi_cooler,brand_extra,15,softDrink-cocaCola-cocoColaBottle-2000ml,Coca-Cola
+visi_cooler,brand_extra,16,softDrink-cocaCola-cocoColaBottle-2500ml,Coca-Cola
+visi_cooler,brand_extra,17,softDrink-cocaCola-cocoColaBottle-250ml,Coca-Cola
+visi_cooler,brand_extra,18,softDrink-cocaCola-cocoColaBottle-750ml,Coca-Cola
+visi_cooler,brand_extra,19,softDrink-cocaCola-cokeZeroSugarBottle-750ml,Coke Zero
+visi_cooler,brand_extra,20,softDrink-cocaCola-dietCokeCan-300ml,
+visi_cooler,brand_extra,21,softDrink-cocaCola-fantaBottle-2250ml,Coca-Cola
+visi_cooler,brand_extra,22,softDrink-cocaCola-fantaBottle-2500ml,Coca-Cola
+visi_cooler,brand_extra,23,softDrink-cocaCola-fantaBottle-250ml,Coca-Cola
+visi_cooler,brand_extra,24,softDrink-cocaCola-fantaBottle-750ml,Coca-Cola
+visi_cooler,brand_extra,25,softDrink-cocaCola-fantaCan-180ml,Coca-Cola
+visi_cooler,brand_extra,26,softDrink-cocaCola-fantaCan-300ml,Coca-Cola
+visi_cooler,brand_extra,27,softDrink-cocaCola-limcaBottle-2250ml,Limca
+visi_cooler,brand_extra,28,softDrink-cocaCola-limcaBottle-250ml,Limca
+visi_cooler,brand_extra,29,softDrink-cocaCola-limcaBottle-750ml,Limca
+visi_cooler,brand_extra,30,softDrink-cocaCola-limcaCan-300ml,Limca
+visi_cooler,brand_extra,31,softDrink-cocaCola-spriteBottle-2000ml,Coca-Cola
+visi_cooler,brand_extra,32,softDrink-cocaCola-spriteBottle-2500ml,Coca-Cola
+visi_cooler,brand_extra,33,softDrink-cocaCola-spriteBottle-250ml,Coca-Cola
+visi_cooler,brand_extra,34,softDrink-cocaCola-spriteBottle-750ml,Coca-Cola
+visi_cooler,brand_extra,35,softDrink-cocaCola-spriteCan-300ml,Coca-Cola
+visi_cooler,brand_extra,36,softDrink-cocaCola-thumsUpBottle-2000ml,Coca-Cola
+visi_cooler,brand_extra,37,softDrink-cocaCola-thumsUpBottle-2250ml,Coca-Cola
+visi_cooler,brand_extra,38,softDrink-cocaCola-thumsUpBottle-2500ml,Coca-Cola
+visi_cooler,brand_extra,39,softDrink-cocaCola-thumsUpBottle-250ml,Coca-Cola
+visi_cooler,brand_extra,40,softDrink-cocaCola-thumsUpBottle-750ml,Coca-Cola
+visi_cooler,brand_extra,41,softDrink-cocaCola-thumsUpCan-300ml,Coca-Cola
+visi_cooler,brand_extra,42,softDrink-pepsico-7upBottle-2000ml,Pepsi
+visi_cooler,brand_extra,43,softDrink-pepsico-7upBottle-750ml,Pepsi
+visi_cooler,brand_extra,44,softDrink-pepsico-mirindaBottle-2000ml,Pepsi
+visi_cooler,brand_extra,45,softDrink-pepsico-mirindaBottle-250ml,Pepsi
+visi_cooler,brand_extra,46,softDrink-pepsico-mirindaBottle-300ml,Pepsi
+visi_cooler,brand_extra,47,softDrink-pepsico-mirindaBottle-750ml,Pepsi
+visi_cooler,brand_extra,48,softDrink-pepsico-mirindaCan-300ml,Pepsi
+visi_cooler,brand_extra,49,softDrink-pepsico-mountainDewBottle-2000ml,Pepsi
+visi_cooler,brand_extra,50,softDrink-pepsico-mountainDewBottle-250ml,Pepsi
+visi_cooler,brand_extra,51,softDrink-pepsico-mountainDewBottle-750ml,Pepsi
+visi_cooler,brand_extra,52,softDrink-pepsico-mountainDewCan-300ml,Pepsi
+visi_cooler,brand_extra,53,softDrink-pepsico-pepsiBlackZeroSugarCan-300ml,Pepsi
+visi_cooler,brand_extra,54,softDrink-pepsico-pepsiBottle-2000ml,Pepsi
+visi_cooler,brand_extra,55,softDrink-pepsico-pepsiBottle-250ml,Pepsi
+visi_cooler,brand_extra,56,softDrink-pepsico-pepsiBottle-750ml,Pepsi
+visi_cooler,brand_extra,57,softDrink-pepsico-pepsiCan-300ml,Pepsi
+visi_cooler,brand_extra,58,softDrink-reliance-campaBottle-1000ml,
+visi_cooler,brand_extra,59,softDrink-reliance-campaBottle-2000ml,
+visi_cooler,brand_extra,60,softDrink-reliance-campaCan-185ml,
+visi_cooler,brand_extra,61,softDrink-reliance-campaCan-330ml,
+visi_cooler,brand_extra,62,softDrink-reliance-campaFlvrdDrinkBottle-500ml,
+soft_drinks,brand_extra,0,CocaCola,Coca-Cola
+soft_drinks,brand_extra,1,CocaColaLight,
+soft_drinks,brand_extra,2,CocaColaZero,Coke Zero
+soft_drinks,brand_extra,3,DamlaSu,
+soft_drinks,brand_extra,4,ErikliSu,
+soft_drinks,brand_extra,5,Fanta,Fanta
+soft_drinks,brand_extra,6,Pepsi,Pepsi
+soft_drinks,brand_extra,7,PepsiMax,
+soft_drinks,brand_extra,8,PepsiTwist,
+soft_drinks,brand_extra,9,PinarSu,
+soft_drinks,brand_extra,10,Sprite,Sprite
+soft_drinks,brand_extra,11,TorkuNoon,
+cold_drinks,brand_extra,0,7up bottel,7UP
+cold_drinks,brand_extra,1,7up can,7UP
+cold_drinks,brand_extra,2,Red Bull bottel,
+cold_drinks,brand_extra,3,Red Bull can,
+cold_drinks,brand_extra,4,clemon bottel,
+cold_drinks,brand_extra,5,clemon can,
+cold_drinks,brand_extra,6,coca cola bottel,Coca-Cola
+cold_drinks,brand_extra,7,coca cola can,Coca-Cola
+cold_drinks,brand_extra,8,coke bottel,Coca-Cola
+cold_drinks,brand_extra,9,coke can,Coca-Cola
+cold_drinks,brand_extra,10,fanta bottel,Fanta
+cold_drinks,brand_extra,11,fanta can,Fanta
+cold_drinks,brand_extra,12,mirinda bottel,Mirinda
+cold_drinks,brand_extra,13,mirinda can,Mirinda
+cold_drinks,brand_extra,14,mojo bottel,
+cold_drinks,brand_extra,15,mojo can,
+cold_drinks,brand_extra,16,mountain dew bottel,Mountain Dew
+cold_drinks,brand_extra,17,mountain dew bottle,Mountain Dew
+cold_drinks,brand_extra,18,mountain dew can,Mountain Dew
+cold_drinks,brand_extra,19,pepsi bottel,Pepsi
+cold_drinks,brand_extra,20,pepsi can,Pepsi
+cold_drinks,brand_extra,21,speed bottel,
+cold_drinks,brand_extra,22,speed can,
+cold_drinks,brand_extra,23,sprite bottel,Sprite
+cold_drinks,brand_extra,24,sprite can,Sprite
+cold_drinks,brand_extra,25,tango bottel,
+cold_drinks,brand_extra,26,tango can,
+mango_frooti,focus,0,B Natural Apple Fiber,
+mango_frooti,focus,1,B Natural Guava Fiber,
+mango_frooti,focus,2,B Natural Guava Fiber 180ml,
+mango_frooti,focus,3,B Natural Litchi Fiber,
+mango_frooti,focus,4,B Natural Mango Bitz,
+mango_frooti,focus,5,B Natural Mango Fiber,
+mango_frooti,focus,6,B natural mixed fruit,
+mango_frooti,focus,7,Dabur Honey,
+mango_frooti,focus,8,Dabur Squeeze Honey,
+mango_frooti,focus,9,Frooti,Frooti
+mango_frooti,focus,10,Glucon D,
+mango_frooti,focus,11,Glucon D orange,
+mango_frooti,focus,12,Glucose - D  Pet Jar,
+mango_frooti,focus,13,Maaza mango,Maaza
+mango_frooti,focus,14,Paper Boat Aamras,
+mango_frooti,focus,15,Paper Boat Aamras 200ml,
+mango_frooti,focus,16,Paper Boat Anar 200ml,
+mango_frooti,focus,17,Paper Boat Slurpy Mango,
+mango_frooti,focus,18,Paperboat coconut water 200 ml,
+mango_frooti,focus,19,Real Activ Coconut Water 1Ltr - Tetra,
+mango_frooti,focus,20,Real Activ Fiber Multi Fruit,
+mango_frooti,focus,21,Real Activ Mixed Fruit,
+mango_frooti,focus,22,Real Active Apple,
+mango_frooti,focus,23,Real Active Orange,
+mango_frooti,focus,24,Real Aloe-Kiwi,
+mango_frooti,focus,25,Real Alphonso Mango Nector,
+mango_frooti,focus,26,Real Beetroot Carrot,
+mango_frooti,focus,27,Real Chatpata Guava Nector,
+mango_frooti,focus,28,Real Cranberry Nectar,
+mango_frooti,focus,29,Real Cucumber Spinach,
+mango_frooti,focus,30,Real Fruit Power Apple,
+mango_frooti,focus,31,Real Fruit Power Pomegranate 180ml,
+mango_frooti,focus,32,Real Gauva Nectar,
+mango_frooti,focus,33,Real Gauva Nectar 200ml,
+mango_frooti,focus,34,Real Grape Nectar,
+mango_frooti,focus,35,Real Guava Nector,
+mango_frooti,focus,36,Real Litchi Nectar,
+mango_frooti,focus,37,Real Litchi Nectar 200ml,
+mango_frooti,focus,38,Real Mango Nectar,
+mango_frooti,focus,39,Real Mango Nectar 200ml,
+mango_frooti,focus,40,Real Masala Mixed Fruit,
+mango_frooti,focus,41,Real Masaledaar Pomegranate Nector,
+mango_frooti,focus,42,Real Mausambi,
+mango_frooti,focus,43,Real Mixed Juice,
+mango_frooti,focus,44,Real Mixed Juice 180ml,
+mango_frooti,focus,45,Real Orange Juice,
+mango_frooti,focus,46,Real Orange Juice 180ml,
+mango_frooti,focus,47,Real Pineapple Juice,
+mango_frooti,focus,48,Real Pomegranate Nectar,
+mango_frooti,focus,49,Real Tomato,
+mango_frooti,focus,50,Real mixed berries,
+mango_frooti,focus,51,Slice,
+mango_frooti,focus,52,Tropicana 100- Orange Fruit Juice,
+mango_frooti,focus,53,Tropicana 100- mixed fruit,
+mango_frooti,focus,54,Tropicana Apple 100- Fruit Juice,
+mango_frooti,focus,55,Tropicana Apple Delight,
+mango_frooti,focus,56,Tropicana Cranberry delight,
+mango_frooti,focus,57,Tropicana Guava Delight,
+mango_frooti,focus,58,Tropicana Guava Delight 200ml,
+mango_frooti,focus,59,Tropicana Litchi Delight,
+mango_frooti,focus,60,Tropicana Mango Delight,
+mango_frooti,focus,61,Tropicana Mixed fruit Delight,
+mango_frooti,focus,62,Tropicana Orange Delight,
+mango_frooti,focus,63,Tropicana Orange delight 200ml,
+mango_frooti,focus,64,Tropicana Pineapple Delight,
+mango_frooti,focus,65,Tropicana Pomegranate Delight,
+mango_frooti,focus,66,frooti,Frooti
+mango_frooti,focus,67,frooti-Rs.20,Frooti
+indian_grocery,brand_extra,0,7up,7UP
+indian_grocery,brand_extra,1,7up_nimbuz,7UP
+indian_grocery,brand_extra,2,Appy_paper,
+indian_grocery,brand_extra,3,Frooti,Frooti
+indian_grocery,brand_extra,4,Frooti_paper,Frooti
+indian_grocery,brand_extra,5,Minute_maid,
+indian_grocery,brand_extra,6,Minute_maid_paper,
+indian_grocery,brand_extra,7,Naturals_bottle,
+indian_grocery,brand_extra,8,Naturals_paper,
+indian_grocery,brand_extra,9,Paper_boat,
+indian_grocery,brand_extra,10,Paper_boat_bottle,
+indian_grocery,brand_extra,11,Paper_boat_box,
+indian_grocery,brand_extra,12,Real_bottle,
+indian_grocery,brand_extra,13,Real_juice_paper,
+indian_grocery,brand_extra,14,Tropicana_paper,
+indian_grocery,brand_extra,15,appyfizz,
+indian_grocery,brand_extra,16,aquafina_water,
+indian_grocery,brand_extra,17,bileri_water,
+indian_grocery,brand_extra,18,bindu_jira,
+indian_grocery,brand_extra,19,coke,Coca-Cola
+indian_grocery,brand_extra,20,coke_tin,Coca-Cola
+indian_grocery,brand_extra,21,coke_tin_combo,Coca-Cola
+indian_grocery,brand_extra,22,fanta,Fanta
+indian_grocery,brand_extra,23,fanta_tin,Fanta
+indian_grocery,brand_extra,24,feasters_bottle,
+indian_grocery,brand_extra,25,fizz_tin,
+indian_grocery,brand_extra,26,kinley_water,
+indian_grocery,brand_extra,27,maaza,Maaza
+indian_grocery,brand_extra,28,maaza_paper,Maaza
+indian_grocery,brand_extra,29,mirinda,Mirinda
+indian_grocery,brand_extra,30,mirinda_tin,Mirinda
+indian_grocery,brand_extra,31,monstor_tin,
+indian_grocery,brand_extra,32,monstor_tin_combo,
+indian_grocery,brand_extra,33,mountain_dew_tin,Mountain Dew
+indian_grocery,brand_extra,34,object,
+indian_grocery,brand_extra,35,pepsi,Pepsi
+indian_grocery,brand_extra,36,pepsi_tin,Pepsi
+indian_grocery,brand_extra,37,red_bull_tin,
+indian_grocery,brand_extra,38,red_bull_tin_combo,
+indian_grocery,brand_extra,39,sarbat,
+indian_grocery,brand_extra,40,slice_tropicana,
+indian_grocery,brand_extra,41,soda,
+indian_grocery,brand_extra,42,sprite,Sprite
+indian_grocery,brand_extra,43,sprite_tin,Sprite
+indian_grocery,brand_extra,44,thumsup,Thums Up
+indian_grocery,brand_extra,45,thumsup_tin,Thums Up
+indian_grocery,brand_extra,46,tropicana_bottle,
+indian_segmentation,brand_extra,0,7-up_2-25ltr,7UP
+indian_segmentation,brand_extra,1,7-up_750ml,7UP
+indian_segmentation,brand_extra,2,Amul_Kool_Kesar_180ml,
+indian_segmentation,brand_extra,3,Amul_Masti-Spiced-Buttermilk_180ml,
+indian_segmentation,brand_extra,4,Amul_Masti-Spiced-Buttermilk_1ltr,
+indian_segmentation,brand_extra,5,Aquafina_Water_1ltr,
+indian_segmentation,brand_extra,6,Aquafina_Water_500ml,
+indian_segmentation,brand_extra,7,B-Natural_Guava_Juice_1ltr,
+indian_segmentation,brand_extra,8,B-Natural_Litchi_Juice_1ltr,
+indian_segmentation,brand_extra,9,B-Natural_MixedFruit_Juice_1ltr,
+indian_segmentation,brand_extra,10,B-Natural_Orange_Juice_1ltr,
+indian_segmentation,brand_extra,11,Bailley_Aqua-Water_1ltr,
+indian_segmentation,brand_extra,12,Bisleri_1ltr,
+indian_segmentation,brand_extra,13,Budweiser_Beats_EnergyDrink_250ml,
+indian_segmentation,brand_extra,14,Budweiser_Beats_Energy_Drink_250ml,
+indian_segmentation,brand_extra,15,Budweiser_GreenApple_Non-Alcoholic_Beer_330ml,
+indian_segmentation,brand_extra,16,Budweiser_Non-Alcoholic_330ml,
+indian_segmentation,brand_extra,17,Budweiser_Non-Alcoholic_Beer_330ml,
+indian_segmentation,brand_extra,18,Campa_Cola_2ltr,
+indian_segmentation,brand_extra,19,Campa_Orange_2ltr,
+indian_segmentation,brand_extra,20,Cavin-s_Chocolate_Milkshake_1ltr,
+indian_segmentation,brand_extra,21,CocaCola_600ml,Coca-Cola
+indian_segmentation,brand_extra,22,Coolberg_Non-alchoholic_Peach_330ml,
+indian_segmentation,brand_extra,23,Cravova_classic_mojito_300ml,
+indian_segmentation,brand_extra,24,Duke-s_Soda_750ml,
+indian_segmentation,brand_extra,25,Fanta_Orange_1ltr,Fanta
+indian_segmentation,brand_extra,26,Fanta_Orange_2-25ltr,Fanta
+indian_segmentation,brand_extra,27,Frooti_Mango_Juice_1-8ltr,Frooti
+indian_segmentation,brand_extra,28,Frooti_Mango_Juice_600ml,Frooti
+indian_segmentation,brand_extra,29,Govind_funzz_Butterscotch_200ml,
+indian_segmentation,brand_extra,30,Govind_funzz_Chocolate_200ml,
+indian_segmentation,brand_extra,31,Govind_funzz_Mango_200ml,
+indian_segmentation,brand_extra,32,Govind_funzz_Pista_200ml,
+indian_segmentation,brand_extra,33,Himalayan_Water_1ltr,
+indian_segmentation,brand_extra,34,Hurricane_Berry_Energy_Drink_250ml,
+indian_segmentation,brand_extra,35,Jeeru_JeeraMasala_2ltr,
+indian_segmentation,brand_extra,36,Kinley_ClubSoda_750ml,
+indian_segmentation,brand_extra,37,Kinley_Water_1ltr,
+indian_segmentation,brand_extra,38,Kinley_Water_500ml,
+indian_segmentation,brand_extra,39,Limca_Lime-n-Lemoni_2-25ltr,Limca
+indian_segmentation,brand_extra,40,Limca_Lime-n-Lemoni_600ml,Limca
+indian_segmentation,brand_extra,41,Limca_LimeNLemon_750ml,Limca
+indian_segmentation,brand_extra,42,Maaza_Mango_Juice_1-2ltr,Maaza
+indian_segmentation,brand_extra,43,Maaza_Mango_Juice_600ml,Maaza
+indian_segmentation,brand_extra,44,MangoMerry_Mango_Juice_1-2ltr,
+indian_segmentation,brand_extra,45,MangoMerry_Mango_Juice_2ltr,
+indian_segmentation,brand_extra,46,Mirinda_Orange_2-25ltr,Mirinda
+indian_segmentation,brand_extra,47,NatureDay_FreshLime_SparklingFruitDrink_600ml,
+indian_segmentation,brand_extra,48,NatureDay_Jeera_SparklingFruitDrink_600ml,
+indian_segmentation,brand_extra,49,NatureDay_Kokum_SparklingFruitDrink_600ml,
+indian_segmentation,brand_extra,50,NatureDay_Lichi_SparklingFruitDrink_600ml,
+indian_segmentation,brand_extra,51,Paperboat_Aamras_1ltr,
+indian_segmentation,brand_extra,52,Patanjali_Divya-Jal_1ltr,
+indian_segmentation,brand_extra,53,Pepsi_2-25ltr,Pepsi
+indian_segmentation,brand_extra,54,Pepsi_600ml,Pepsi
+indian_segmentation,brand_extra,55,Pepsi_750ml,Pepsi
+indian_segmentation,brand_extra,56,Real_Apple_Juice_1ltr,
+indian_segmentation,brand_extra,57,Real_Cranberry_Juice_1ltr,
+indian_segmentation,brand_extra,58,Real_Guava_Juice_1ltr,
+indian_segmentation,brand_extra,59,Real_Litchi_Juice_1ltr,
+indian_segmentation,brand_extra,60,Real_Mango_Juice_1ltr,
+indian_segmentation,brand_extra,61,Real_MixedFruit_Juice_180ml,
+indian_segmentation,brand_extra,62,Real_MixedFruit_Juice_1ltr,
+indian_segmentation,brand_extra,63,Real_Orange_Juice_180ml,
+indian_segmentation,brand_extra,64,Real_Orange_Juice_1ltr,
+indian_segmentation,brand_extra,65,Schweppes_Tonic_Water_300ml,
+indian_segmentation,brand_extra,66,Slice_Mango_Juice_1-75ltr,
+indian_segmentation,brand_extra,67,Sprite_2-25ltr,Sprite
+indian_segmentation,brand_extra,68,Sprite_750ml,Sprite
+indian_segmentation,brand_extra,69,Thumps-Up-Charged-Berry-Bolt_250ml,
+indian_segmentation,brand_extra,70,Thumps-Up_2-25ltr,
+indian_segmentation,brand_extra,71,Thumps-Up_600ml,
+indian_segmentation,brand_extra,72,Thumps-Up_MultiPack_8Pack_250ml,
+indian_segmentation,brand_extra,73,Thums-Up_600ml,Thums Up
+indian_segmentation,brand_extra,74,Tropicana_Guava-Nectar_1ltr,
+indian_segmentation,brand_extra,75,Tropicana_GuavaDelight_Juice_1ltr,
+indian_segmentation,brand_extra,76,Tropicana_LitchiDelight_Juice_1ltr,
+indian_segmentation,brand_extra,77,Tropicana_MixedFruitDelight_Juice_1ltr,
+indian_segmentation,brand_extra,78,Tropicana_OrangeDelight_Juice_1ltr,
+limca_bottles,focus,0,Coca cola BOTTLE,Coca-Cola
+limca_bottles,focus,1,Coca cola CAN,Coca-Cola
+limca_bottles,focus,2,Fanta CAN,Fanta
+limca_bottles,focus,3,Limca BOTTLE,Limca
+limca_bottles,focus,4,Monster CAN,
+limca_bottles,focus,5,Mountain dew BOTTLE,Mountain Dew
+limca_bottles,focus,6,Mountain dew CAN,Mountain Dew
+limca_bottles,focus,7,Pepsi BOTTLE,Pepsi
+limca_bottles,focus,8,Pepsi CAN,Pepsi
+limca_bottles,focus,9,Red bull CAN,
+limca_bottles,focus,10,Schweppes BOTTLE,
+limca_bottles,focus,11,Schweppes CAN,
+limca_bottles,focus,12,Seven up BOTTLE,7UP
+limca_bottles,focus,13,Seven up CAN,7UP
+limca_bottles,focus,14,Sprite BOTTLE,Sprite
+limca_bottles,focus,15,Sprite CAN,Sprite
+limca_bottles,focus,16,Thumbs up BOTTLE,Thums Up
+kandhari,brand_extra,0,Charged 250ml,
+kandhari,brand_extra,1,Coca-Cola 1L,Coca-Cola
+kandhari,brand_extra,2,Coca-Cola 2-25L,Coca-Cola
+kandhari,brand_extra,3,Coca-Cola 200ml,Coca-Cola
+kandhari,brand_extra,4,Coca-Cola 250ml,Coca-Cola
+kandhari,brand_extra,5,Coca-Cola 300ml Can,Coca-Cola
+kandhari,brand_extra,6,Coca-Cola 750ml,Coca-Cola
+kandhari,brand_extra,7,Coca-Cola Zero 250ml,Coke Zero
+kandhari,brand_extra,8,Coca-Cola Zero 300ml Can,Coke Zero
+kandhari,brand_extra,9,Diet Coke 300ml Can,
+kandhari,brand_extra,10,Fanta 1L,Fanta
+kandhari,brand_extra,11,Fanta 2-25L,Fanta
+kandhari,brand_extra,12,Fanta 200ml,Fanta
+kandhari,brand_extra,13,Fanta 250ml,Fanta
+kandhari,brand_extra,14,Fanta 300ml Can,Fanta
+kandhari,brand_extra,15,Fanta 750ml,Fanta
+kandhari,brand_extra,16,Kinley 1L,
+kandhari,brand_extra,17,Kinley 2L,
+kandhari,brand_extra,18,Kinley 500ML,
+kandhari,brand_extra,19,Kinley Soda 1-25L,
+kandhari,brand_extra,20,Kinley Soda 250ml,
+kandhari,brand_extra,21,Kinley Soda 750ml,
+kandhari,brand_extra,22,Limca 1L,Limca
+kandhari,brand_extra,23,Limca 2-25L,Limca
+kandhari,brand_extra,24,Limca 200ml,Limca
+kandhari,brand_extra,25,Limca 250ml,Limca
+kandhari,brand_extra,26,Limca 300ml Can,Limca
+kandhari,brand_extra,27,Limca 750ml,Limca
+kandhari,brand_extra,28,Maaza 1-2L,Maaza
+kandhari,brand_extra,29,Maaza 1-75L,Maaza
+kandhari,brand_extra,30,Maaza 135ml,Maaza
+kandhari,brand_extra,31,Maaza 200ml,Maaza
+kandhari,brand_extra,32,Maaza 250ml,Maaza
+kandhari,brand_extra,33,Maaza 600ml,Maaza
+kandhari,brand_extra,34,Minute Maid 1L,
+kandhari,brand_extra,35,Minute Maid 250ml,
+kandhari,brand_extra,36,Minute Maid 400ml,
+kandhari,brand_extra,37,Schweeps Ginger ale Can,
+kandhari,brand_extra,38,Schweeps Soda Water Can,
+kandhari,brand_extra,39,Schweeps Tonic Water Can,
+kandhari,brand_extra,40,Sprite 1L,Sprite
+kandhari,brand_extra,41,Sprite 2-25L,Sprite
+kandhari,brand_extra,42,Sprite 200ml,Sprite
+kandhari,brand_extra,43,Sprite 250ml,Sprite
+kandhari,brand_extra,44,Sprite 300ml Can,Sprite
+kandhari,brand_extra,45,Sprite 750ml,Sprite
+kandhari,brand_extra,46,Thumbs Up 1L,Thums Up
+kandhari,brand_extra,47,Thumbs Up 2-25L,Thums Up
+kandhari,brand_extra,48,Thumbs Up 200ml,Thums Up
+kandhari,brand_extra,49,Thumbs Up 250ml,Thums Up
+kandhari,brand_extra,50,Thumbs Up 300ml Can,Thums Up
+kandhari,brand_extra,51,Thumbs Up 750ml,Thums Up
+soda_bottles,generic,0,coca-cola,
+soda_bottles,generic,1,fanta,
+soda_bottles,generic,2,sprite,
+supermarket_shelves,shelf,0,Missing,
+supermarket_shelves,shelf,1,Product,
+supermarket_shelves,shelf,2,Unfaced,
+empty_shelves,shelf,0,Empty-space,

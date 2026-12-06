@@ -1,0 +1,3 @@
+audit_id,timestamp,category,shelf_id,zone_id,zone_name,images_scanned,recognised_count,unknown_or_uncertain_count,detected_rows,detected_area_occupancy,potential_empty_regions
+fa4071f1-6778-4db1-a7d2-e0d58f85332e,2026-12-06T18:09:21.626256+00:00,Juice,Z1,Z1,Zone 1,1,63,27,4,80.2,3
+9ae5276f-d134-46ed-aa80-1c5c342f650b,2026-12-06T18:10:21.702647+00:00,Juice,Z2,Z2,Zone 2,1,59,12,4,85.3,2
